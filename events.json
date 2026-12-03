@@ -278,5 +278,25 @@
     "amount": "",
     "conv_price": "",
     "display": "股票競拍掛牌 7872 登豐"
+  },
+  {
+    "date": "2026-12-09",
+    "type": "股票競拍截止",
+    "code": "7874",
+    "name": "禾碩康-KY",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 7874 禾碩康-KY"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "股票競拍掛牌",
+    "code": "7874",
+    "name": "禾碩康-KY",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 7874 禾碩康-KY"
   }
 ]
