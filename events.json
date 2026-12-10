@@ -298,5 +298,65 @@
     "amount": "",
     "conv_price": "",
     "display": "股票競拍掛牌 7874 禾碩康-KY"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "股票競拍截止",
+    "code": "6599",
+    "name": "普達系統",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 6599 普達系統"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "股票競拍掛牌",
+    "code": "6599",
+    "name": "普達系統",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 6599 普達系統"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "股票競拍截止",
+    "code": "7881",
+    "name": "科明",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 7881 科明"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "股票競拍掛牌",
+    "code": "7881",
+    "name": "科明",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 7881 科明"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "股票競拍截止",
+    "code": "7762",
+    "name": "吉晟生",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 7762 吉晟生"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "股票競拍掛牌",
+    "code": "7762",
+    "name": "吉晟生",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 7762 吉晟生"
   }
 ]
