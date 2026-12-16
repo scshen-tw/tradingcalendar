@@ -288,5 +288,25 @@
     "amount": "",
     "conv_price": "",
     "display": "股票競拍掛牌 7762 吉晟生"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "股票競拍截止",
+    "code": "7883",
+    "name": "饗賓",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 7883 饗賓"
+  },
+  {
+    "date": "2027-01-05",
+    "type": "股票競拍掛牌",
+    "code": "7883",
+    "name": "饗賓",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 7883 饗賓"
   }
 ]
