@@ -236,7 +236,7 @@
     "name": "普達系統",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
+    "conv_price": "21.29",
     "display": "股票競拍截止 6599 普達系統"
   },
   {
@@ -246,8 +246,8 @@
     "name": "普達系統",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
-    "display": "股票競拍掛牌 6599 普達系統"
+    "conv_price": "21.29",
+    "display": "股票競拍掛牌 6599 普達系統 承銷價:21.29"
   },
   {
     "date": "2026-12-15",
@@ -256,7 +256,7 @@
     "name": "科明",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
+    "conv_price": "45.15",
     "display": "股票競拍截止 7881 科明"
   },
   {
@@ -266,8 +266,8 @@
     "name": "科明",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
-    "display": "股票競拍掛牌 7881 科明"
+    "conv_price": "45.15",
+    "display": "股票競拍掛牌 7881 科明 承銷價:45.15"
   },
   {
     "date": "2026-12-15",
@@ -276,7 +276,7 @@
     "name": "吉晟生",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
+    "conv_price": "36.38",
     "display": "股票競拍截止 7762 吉晟生"
   },
   {
@@ -286,8 +286,8 @@
     "name": "吉晟生",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
-    "display": "股票競拍掛牌 7762 吉晟生"
+    "conv_price": "36.38",
+    "display": "股票競拍掛牌 7762 吉晟生 承銷價:36.38"
   },
   {
     "date": "2026-12-21",
