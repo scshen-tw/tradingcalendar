@@ -308,5 +308,25 @@
     "amount": "",
     "conv_price": "",
     "display": "股票競拍掛牌 7883 饗賓"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "股票競拍截止",
+    "code": "8345",
+    "name": "超秦",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍截止 8345 超秦"
+  },
+  {
+    "date": "2027-01-08",
+    "type": "股票競拍掛牌",
+    "code": "8345",
+    "name": "超秦",
+    "tcri": "",
+    "amount": "",
+    "conv_price": "",
+    "display": "股票競拍掛牌 8345 超秦"
   }
 ]
