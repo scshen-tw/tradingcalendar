@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "type": "CB詢圈掛牌",
-    "code": "23673",
-    "name": "燿華三",
-    "tcri": "tcri6",
-    "amount": "10.00E",
-    "conv_price": "42.3",
-    "display": "CB詢圈掛牌 23673 燿華三 tcri6 10.00E 轉:42.3"
-  },
-  {
     "date": "2026-12-21",
     "type": "CB詢圈掛牌",
     "code": "31471",
@@ -60,14 +50,24 @@
     "display": "CB詢圈掛牌 49125 聯德控股五KY tcri6 5E 轉:6.69"
   },
   {
-    "date": "2026-02-25",
+    "date": "2026-03-25",
     "type": "CB詢圈掛牌",
-    "code": "33741",
-    "name": "精材一",
-    "tcri": "tcri5",
-    "amount": "150E",
-    "conv_price": "27.14",
-    "display": "CB詢圈掛牌 33741 精材一 tcri5 150E 轉:27.14"
+    "code": "52921",
+    "name": "華懋一",
+    "tcri": "tcri6",
+    "amount": "8E",
+    "conv_price": "4.63",
+    "display": "CB詢圈掛牌 52921 華懋一 tcri6 8E 轉:4.63"
+  },
+  {
+    "date": "2026-10-09",
+    "type": "CB詢圈掛牌",
+    "code": "31353",
+    "name": "凌航三",
+    "tcri": "tcri6",
+    "amount": "5E",
+    "conv_price": "10.24",
+    "display": "CB詢圈掛牌 31353 凌航三 tcri6 5E 轉:10.24"
   },
   {
     "date": "2026-12-09",
@@ -156,7 +156,7 @@
     "name": "饗賓",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
+    "conv_price": "188.55",
     "display": "股票競拍截止 7883 饗賓"
   },
   {
@@ -166,8 +166,8 @@
     "name": "饗賓",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
-    "display": "股票競拍掛牌 7883 饗賓"
+    "conv_price": "188.55",
+    "display": "股票競拍掛牌 7883 饗賓 承銷價:188.55"
   },
   {
     "date": "2026-12-24",
