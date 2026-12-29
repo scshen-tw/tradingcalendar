@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "type": "CB詢圈掛牌",
-    "code": "31471",
-    "name": "大綜一",
-    "tcri": "tcri5",
-    "amount": "12.00E",
-    "conv_price": "310",
-    "display": "CB詢圈掛牌 31471 大綜一 tcri5 12.00E 轉:310"
-  },
-  {
     "date": "2026-12-17",
     "type": "CB競拍截止",
     "code": "45563",
@@ -146,7 +136,7 @@
     "name": "超秦",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
+    "conv_price": "27.00",
     "display": "股票競拍截止 8345 超秦"
   },
   {
@@ -156,8 +146,8 @@
     "name": "超秦",
     "tcri": "",
     "amount": "",
-    "conv_price": "",
-    "display": "股票競拍掛牌 8345 超秦"
+    "conv_price": "27.00",
+    "display": "股票競拍掛牌 8345 超秦 承銷價:27.00"
   },
   {
     "date": "2026-12-29",
